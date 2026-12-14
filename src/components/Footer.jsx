@@ -3,12 +3,15 @@ import { Link } from "react-router-dom";
 import logo from "@/assets/logo.png";
 import { servicesData } from "@/data/servicesData";
 import { socialLinks } from "@/data/site";
+import { TikTok, Pinterest } from "@/components/BrandIcons";
 
 const socials = [
   { label: "Facebook", url: socialLinks.facebook, Icon: Facebook },
   { label: "Instagram", url: socialLinks.instagram, Icon: Instagram },
-  { label: "YouTube", url: socialLinks.youtube, Icon: Youtube },
+  { label: "TikTok", url: socialLinks.tiktok, Icon: TikTok },
   { label: "LinkedIn", url: socialLinks.linkedin, Icon: Linkedin },
+  { label: "Pinterest", url: socialLinks.pinterest, Icon: Pinterest },
+  { label: "YouTube", url: socialLinks.youtube, Icon: Youtube },
 ].filter((s) => s.url);
 
 const Footer = () => {
@@ -38,7 +41,7 @@ const Footer = () => {
               <p className="text-sm text-muted-foreground">
                 Suivez Code Trend pour découvrir nos dernières réalisations et coulisses de tournage.
               </p>
-              <div className="flex items-center gap-3">
+              <div className="flex flex-wrap items-center gap-3">
                 {socials.map(({ label, url, Icon }) => (
                   <a
                     key={label}
@@ -46,7 +49,7 @@ const Footer = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-card border border-border text-muted-foreground hover:text-primary hover:border-primary/70 transition-colors"
-                    aria-label={label}
+                    aria-label={`Code Trend sur ${label}`}
                   >
                     <Icon className="h-4 w-4" />
                   </a>
