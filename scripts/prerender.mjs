@@ -8,25 +8,23 @@ import { createServer } from "vite";
 
 const SITE = "https://thecodetrend.com";
 
-// Put the agency's real profile URLs here. While empty, the schema has no sameAs.
-const SOCIAL_PROFILES = [
-  // "https://www.facebook.com/…",
-  // "https://www.instagram.com/…",
-];
 
 const dist = path.resolve("dist");
 const template = fs.readFileSync(path.join(dist, "index.html"), "utf8");
 
 // Load the data modules through Vite so the "@/" alias, icons and image imports resolve.
 const vite = await createServer({ server: { middlewareMode: true }, appType: "custom", logLevel: "error" });
-let servicesData, serviceFaqs;
+let servicesData, serviceFaqs, socialLinks;
 try {
   ({ servicesData } = await vite.ssrLoadModule("/src/data/servicesData.js"));
   ({ serviceFaqs } = await vite.ssrLoadModule("/src/data/serviceFaqs.js"));
+  ({ socialLinks } = await vite.ssrLoadModule("/src/data/site.js"));
 } finally {
   await vite.close();
 }
 const services = Object.values(servicesData);
+// Real profile URLs from src/data/site.js; while none is set, the schema has no sameAs.
+const SOCIAL_PROFILES = Object.values(socialLinks).filter(Boolean);
 
 const esc = (s) =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");

@@ -2,6 +2,14 @@ import { Facebook, Instagram, Youtube, Linkedin, MapPin, Phone, Mail } from "luc
 import { Link } from "react-router-dom";
 import logo from "@/assets/logo.png";
 import { servicesData } from "@/data/servicesData";
+import { socialLinks } from "@/data/site";
+
+const socials = [
+  { label: "Facebook", url: socialLinks.facebook, Icon: Facebook },
+  { label: "Instagram", url: socialLinks.instagram, Icon: Instagram },
+  { label: "YouTube", url: socialLinks.youtube, Icon: Youtube },
+  { label: "LinkedIn", url: socialLinks.linkedin, Icon: Linkedin },
+].filter((s) => s.url);
 
 const Footer = () => {
   const year = new Date().getFullYear();
@@ -9,7 +17,7 @@ const Footer = () => {
   return (
     <footer className="border-t border-border bg-primary/10 dark:bg-background">
       <div className="container mx-auto px-6 py-12">
-        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+        <div className={`grid gap-10 md:grid-cols-2 ${socials.length > 0 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
           {/* Logo + description */}
           <div className="space-y-4 lg:col-span-1">
             <div className="flex items-center gap-3">
@@ -21,45 +29,31 @@ const Footer = () => {
             </p>
           </div>
 
-          {/* Réseaux sociaux */}
-          <div className="space-y-3">
-            <h3 className="text-sm font-semibold uppercase tracking-[0.18em] text-muted-foreground">
-              Réseaux sociaux
-            </h3>
-            <p className="text-sm text-muted-foreground">
-              Suivez Code Trend pour découvrir nos dernières réalisations et coulisses de tournage.
-            </p>
-            <div className="flex items-center gap-3">
-              <a
-                href="#"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-card border border-border text-muted-foreground hover:text-primary hover:border-primary/70 transition-colors"
-                aria-label="Facebook"
-              >
-                <Facebook className="h-4 w-4" />
-              </a>
-              <a
-                href="#"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-card border border-border text-muted-foreground hover:text-primary hover:border-primary/70 transition-colors"
-                aria-label="Instagram"
-              >
-                <Instagram className="h-4 w-4" />
-              </a>
-              <a
-                href="#"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-card border border-border text-muted-foreground hover:text-primary hover:border-primary/70 transition-colors"
-                aria-label="YouTube"
-              >
-                <Youtube className="h-4 w-4" />
-              </a>
-              <a
-                href="#"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-card border border-border text-muted-foreground hover:text-primary hover:border-primary/70 transition-colors"
-                aria-label="LinkedIn"
-              >
-                <Linkedin className="h-4 w-4" />
-              </a>
+          {/* Réseaux sociaux : affichés seulement quand l'URL est renseignée dans src/data/site.js */}
+          {socials.length > 0 && (
+            <div className="space-y-3">
+              <h3 className="text-sm font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+                Réseaux sociaux
+              </h3>
+              <p className="text-sm text-muted-foreground">
+                Suivez Code Trend pour découvrir nos dernières réalisations et coulisses de tournage.
+              </p>
+              <div className="flex items-center gap-3">
+                {socials.map(({ label, url, Icon }) => (
+                  <a
+                    key={label}
+                    href={url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-card border border-border text-muted-foreground hover:text-primary hover:border-primary/70 transition-colors"
+                    aria-label={label}
+                  >
+                    <Icon className="h-4 w-4" />
+                  </a>
+                ))}
+              </div>
             </div>
-          </div>
+          )}
 
           {/* Contact */}
           <div className="space-y-3">
