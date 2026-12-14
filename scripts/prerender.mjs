@@ -43,7 +43,8 @@ const metaTag = (attr, name) => new RegExp(`<meta\\s+${attr}="${name}"\\s+conten
 const CANONICAL = /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/;
 const JSONLD = /<script type="application\/ld\+json">([\s\S]*?)<\/script>/;
 const ROOT = /<div id="root">\s*<\/div>/;
-const NOSCRIPT = /<noscript>[\s\S]*?<\/noscript>/;
+// The page-content <noscript> block (starts with a <div>), not the Google Tag Manager one.
+const NOSCRIPT = /<noscript>\s*<div[\s\S]*?<\/noscript>/;
 
 function baseSchema({ keepFaq }) {
   const match = template.match(JSONLD);
