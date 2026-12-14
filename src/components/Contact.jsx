@@ -120,7 +120,14 @@ ${formData.message}
               </div>
               <div>
                 <p className="font-semibold mb-1">Téléphone</p>
-                <p className="text-sm text-muted-foreground">+212 5393-73710</p>
+                <p className="text-sm text-muted-foreground">
+                  <a href="tel:+212539373710" className="hover:text-primary transition-colors">+212 5393-73710</a>
+                  <span className="text-xs"> (fixe)</span>
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  <a href="tel:+212667026143" className="hover:text-primary transition-colors">+212 6 67 02 61 43</a>
+                  <span className="text-xs"> (mobile)</span>
+                </p>
                 <p className="text-xs text-muted-foreground mt-1">Lun – Sam : 09:00 – 19:00</p>
               </div>
             </div>

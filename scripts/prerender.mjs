@@ -98,7 +98,7 @@ const serviceLinks = (exceptSlug) =>
     .map((s) => `<li><a href="/${s.slug}">${esc(s.title)}</a></li>`)
     .join("")}</ul>`;
 
-const contact = `<section><h2>Contact</h2><p>N°6 3ème étage bureau N°5, Quartier Lalla Chafia, Tanger 90000, Maroc</p><p><a href="tel:+212539373710">+212 5393-73710</a> · <a href="mailto:codetrend@outlook.fr">codetrend@outlook.fr</a></p></section>`;
+const contact = `<section><h2>Contact</h2><p>N°6 3ème étage bureau N°5, Quartier Lalla Chafia, Tanger 90000, Maroc</p><p><a href="tel:+212539373710">+212 5393-73710</a> · <a href="tel:+212667026143">+212 6 67 02 61 43</a> · <a href="mailto:codetrend@outlook.fr">codetrend@outlook.fr</a></p></section>`;
 
 // React (createRoot in main.jsx) replaces everything inside #root when it starts.
 const wrap = (inner) =>

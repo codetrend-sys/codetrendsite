@@ -26,7 +26,7 @@ export const faqData = [
   {
     question: "Comment obtenir un devis gratuit pour mon projet ?",
     answer:
-      "Il vous suffit de remplir le formulaire de contact en ligne, d'écrire à codetrend@outlook.fr ou de nous appeler directement au +212 5393-73710. Notre équipe analyse votre besoin et vous transmet une proposition stratégique détaillée sous 24 à 48 heures.",
+      "Il vous suffit de remplir le formulaire de contact en ligne, d'écrire à codetrend@outlook.fr ou de nous appeler directement au +212 5393-73710 (fixe) ou au +212 6 67 02 61 43 (mobile). Notre équipe analyse votre besoin et vous transmet une proposition stratégique détaillée sous 24 à 48 heures.",
   },
 ];
 

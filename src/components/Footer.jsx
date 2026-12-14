@@ -79,6 +79,12 @@ const Footer = () => {
                 </a>
               </li>
               <li className="flex items-center gap-3">
+                <Phone className="h-4 w-4 text-primary" />
+                <a href="tel:+212667026143" className="hover:text-primary transition-colors">
+                  +212 6 67 02 61 43
+                </a>
+              </li>
+              <li className="flex items-center gap-3">
                 <Mail className="h-4 w-4 text-primary" />
                 <a href="mailto:codetrend@outlook.fr" className="hover:text-primary transition-colors">
                   codetrend@outlook.fr
