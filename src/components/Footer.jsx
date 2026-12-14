@@ -93,7 +93,7 @@ const Footer = () => {
               Nous trouver
             </h3>
             <div className="overflow-hidden rounded-2xl border border-border bg-card shadow-sm">
-              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12948.096781909646!2d-5.838485444580129!3d35.774782000000016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0c79431a2f9729%3A0xf1ec0f615c940f02!2sCode%20Trend!5e0!3m2!1sen!2sma!4v1770818424200!5m2!1sen!2sma"
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12948.096781909646!2d-5.820461!3d35.774782000000016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0c79431a2f9729%3A0xf1ec0f615c940f02!2sCode%20Trend!5e0!3m2!1sen!2sma!4v1770818424200!5m2!1sen!2sma"
                className="h-40 w-full"
                title="Localisation Code Trend"
                loading="lazy"
