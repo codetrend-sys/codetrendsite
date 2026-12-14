@@ -23,8 +23,9 @@ const Contact = () => {
     }
 
     const phoneDigits = formData.phone.replace(/\D/g, "");
-    if (phoneDigits.length !== 10) {
-      toast.error("Veuillez saisir un numéro de téléphone valide à 10 chiffres.");
+    // Optional field: accept empty, Moroccan and international numbers.
+    if (phoneDigits && (phoneDigits.length < 9 || phoneDigits.length > 15)) {
+      toast.error("Veuillez saisir un numéro de téléphone valide.");
       return;
     }
 

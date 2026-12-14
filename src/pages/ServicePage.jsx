@@ -71,7 +71,7 @@ const ServicePage = ({ serviceSlug }) => {
       "@graph": [
         {
           "@type": "Service",
-          "@id": `https://www.thecodetrend.com/${service.slug}#service`,
+          "@id": `https://thecodetrend.com/${service.slug}#service`,
           "name": service.title,
           "serviceType": service.heroHighlight,
           "provider": {
@@ -120,7 +120,7 @@ const ServicePage = ({ serviceSlug }) => {
       <SEOHead
         title={service.metaTitle}
         description={service.metaDescription}
-        canonical={`https://www.thecodetrend.com/${service.slug}`}
+        canonical={`https://thecodetrend.com/${service.slug}`}
         schema={schema}
         ogImage={service.heroImage}
       />

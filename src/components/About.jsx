@@ -1,5 +1,5 @@
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import {
   Megaphone,
   Code2,
@@ -172,7 +172,9 @@ const ServiceCard = ({ service, index }) => {
 
         <div>
           <h3 className="text-2xl font-bold mb-2 mt-8  group-hover:text-primary transition-colors">
-            {service.title}
+            <Link to={service.link} onClick={(e) => e.stopPropagation()}>
+              {service.title}
+            </Link>
           </h3>
           <p className="text-muted-foreground group-hover:text-foreground text-base leading-relaxed max-w-[280px] opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500 bg-background/80 backdrop-blur-md p-4 -ml-4 rounded-2xl shadow-lg shadow-black/5 whitespace-pre-line">
             {service.description}

@@ -55,8 +55,8 @@ const knowledgeBase = {
     response:
       "📍 **Nos Coordonnées :**\n\n" +
       "**🏢 Adresse :**\nN°6 3ème étage bureau N° 5\nQuartier lalla chafia rue A\nTanger 90000, Maroc\n\n" +
-      "**📞 Téléphone :**\n+212 6 60 36 31 48\n\n" +
-      "**📧 Email :**\ncontact@thecodetrend.com\n\n" +
+      "**📞 Téléphone :**\n+212 5393-73710\n\n" +
+      "**📧 Email :**\ncodetrend@outlook.fr\n\n" +
       "**⏰ Horaires :**\nLundi - Samedi : 09:00 - 19:00\n\n" +
       "**🌍 Zone de service :**\nTout le Maroc et international\n\n" +
       "Nous sommes basés à Tanger mais servons partout !",

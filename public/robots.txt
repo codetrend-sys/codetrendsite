@@ -1,4 +1,4 @@
-# robots.txt for Code Trend (https://www.thecodetrend.com)
+# robots.txt for Code Trend (https://thecodetrend.com)
 User-agent: *
 Allow: /
 Disallow: /api/
@@ -42,4 +42,4 @@ User-agent: cohere-ai
 Allow: /
 
 # Sitemaps & AI Knowledge Base
-Sitemap: https://www.thecodetrend.com/sitemap.xml
+Sitemap: https://thecodetrend.com/sitemap.xml

@@ -103,6 +103,8 @@ const Partners = () => {
                   <img
                     src={partner.logo}
                     alt={partner.name}
+                    loading="lazy"
+                    decoding="async"
                     className="max-h-16 md:max-h-20 w-auto object-contain"
                   />
                 </div>

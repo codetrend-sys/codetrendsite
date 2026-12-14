@@ -5,7 +5,7 @@ const SEOHead = ({
   description,
   canonical,
   schema,
-  ogImage = "https://www.thecodetrend.com/logo.png",
+  ogImage = "https://thecodetrend.com/logo.png",
 }) => {
   useEffect(() => {
     // 1. Mettre à jour le titre du document

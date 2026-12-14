@@ -48,7 +48,7 @@ export const servicesData = {
     heroBadge: "Acquisition B2B & E-Commerce · Tanger & Maroc",
     heroImage:
       "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1600",
-    metaTitle: "Agence Marketing Digital à Tanger | Ads, SEO & Social Media - Code Trend",
+    metaTitle: "Agence Marketing Digital Tanger : Meta & Google Ads | Code Trend",
     metaDescription:
       "Propulsez vos ventes avec Code Trend, l'agence de marketing digital de référence à Tanger, Maroc. Campagnes Meta Ads, Google Ads, création de contenu et stratégie ROIste.",
     stats: [
@@ -113,7 +113,7 @@ export const servicesData = {
     heroBadge: "Développement Web & E-Commerce · Tanger & Maroc",
     heroImage:
       "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=1600",
-    metaTitle: "Création de Sites Web à Tanger & au Maroc | E-Commerce & Vitrine - Code Trend",
+    metaTitle: "Création Site Web Tanger : Vitrine & E-commerce | Code Trend",
     metaDescription:
       "Conception de sites internet professionnels, modernes et optimisés SEO à Tanger (Maroc). Sites vitrines, e-commerce et applications sur-mesure.",
     stats: [
@@ -178,7 +178,7 @@ export const servicesData = {
     heroBadge: "Studio Cinéma & Vidéo · Tanger & Partout au Maroc",
     heroImage:
       "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&q=80&w=1600",
-    metaTitle: "Production Audiovisuelle & Vidéo Publicitaire au Maroc | Code Trend Tanger",
+    metaTitle: "Production Vidéo Publicitaire à Tanger & au Maroc | Code Trend",
     metaDescription:
       "Studio de production vidéo de référence à Tanger, Maroc. Spots publicitaires, vidéos corporate d'entreprise, reels verticaux et captation 4K professionnelle.",
     stats: [
@@ -243,7 +243,7 @@ export const servicesData = {
     heroBadge: "Gestion Réseaux Sociaux · Tanger & Tout le Maroc",
     heroImage:
       "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&q=80&w=1600",
-    metaTitle: "Social Media Management à Tanger & Maroc | Community Management - Code Trend",
+    metaTitle: "Community Manager à Tanger & au Maroc | Code Trend",
     metaDescription:
       "Développez une communauté active et engagée avec Code Trend à Tanger. Stratégie éditoriale, community management pro, modération et création de contenu social media.",
     stats: [
@@ -373,7 +373,7 @@ export const servicesData = {
     heroBadge: "Design de Marque & Stratégie · Tanger & Maroc",
     heroImage:
       "https://images.unsplash.com/photo-1542744094-3a31f272c490?auto=format&fit=crop&q=80&w=1600",
-    metaTitle: "Agence Branding & Identité Visuelle à Tanger | Code Trend Maroc",
+    metaTitle: "Création Logo & Identité Visuelle à Tanger, Maroc | Code Trend",
     metaDescription:
       "Conception d'identités visuelles puissantes et mémorables à Tanger. Création de logo, charte graphique, packaging et positionnement de marque stratégique.",
     stats: [
@@ -438,7 +438,7 @@ export const servicesData = {
     heroBadge: "Studio de Création de Contenu · Tanger & Maroc",
     heroImage:
       "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=1600",
-    metaTitle: "Création de Contenu Digital à Tanger | Vidéos Virales & Motion Design - Code Trend",
+    metaTitle: "Création de Contenu à Tanger : Reels, TikTok & Motion | Code Trend",
     metaDescription:
       "Production de contenus digitaux percutants à Tanger et au Maroc : formats courts TikTok/Reels, motion design, infographies et visuels engageants pour vos réseaux.",
     stats: [
@@ -503,7 +503,7 @@ export const servicesData = {
     heroBadge: "Référencement Naturel & SEO Local · Tanger & Maroc",
     heroImage:
       "https://images.unsplash.com/photo-1562577309-4932fdd64cd1?auto=format&fit=crop&q=80&w=1600",
-    metaTitle: "Agence SEO à Tanger & Maroc | Référencement Naturel Google - Code Trend",
+    metaTitle: "Agence SEO Tanger & Maroc : Référencement Google | Code Trend",
     metaDescription:
       "Positionnez votre site sur la 1ère page de Google avec l'agence SEO Code Trend à Tanger. Audit technique, SEO local Tanger, mots-clés commerciaux et netlinking Maroc.",
     stats: [

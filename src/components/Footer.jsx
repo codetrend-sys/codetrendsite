@@ -1,5 +1,7 @@
 import { Facebook, Instagram, Youtube, Linkedin, MapPin, Phone, Mail } from "lucide-react";
+import { Link } from "react-router-dom";
 import logo from "@/assets/logo.png";
+import { servicesData } from "@/data/servicesData";
 
 const Footer = () => {
   const year = new Date().getFullYear();
@@ -102,6 +104,21 @@ const Footer = () => {
             </div>
           </div>
         </div>
+
+        <nav aria-label="Nos services" className="mt-10 border-t border-border/60 pt-6">
+          <h3 className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+            Nos services
+          </h3>
+          <ul className="grid gap-2 text-sm text-muted-foreground sm:grid-cols-2 lg:grid-cols-3">
+            {Object.values(servicesData).map((s) => (
+              <li key={s.slug}>
+                <Link to={`/${s.slug}`} className="hover:text-primary transition-colors">
+                  {s.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
 
         <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-border/60 pt-6 text-xs text-muted-foreground md:flex-row">
           <p>© {year} Code Trend. Tous droits réservés.</p>
