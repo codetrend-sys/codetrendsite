@@ -50,7 +50,7 @@ export const servicesData = {
       "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1600",
     metaTitle: "Agence Marketing Digital Tanger : Meta & Google Ads | Code Trend",
     metaDescription:
-      "Propulsez vos ventes avec Code Trend, l'agence de marketing digital de référence à Tanger, Maroc. Campagnes Meta Ads, Google Ads, création de contenu et stratégie ROIste.",
+      "Propulsez vos ventes avec Code Trend, agence de marketing digital à Tanger, Maroc. Campagnes Meta Ads et Google Ads, création de contenu et stratégie.",
     stats: [
       { val: "x3.85", label: "ROAS Moyen Campagnes" },
       { val: "-42%", label: "Coût d'Acquisition Lead" },
@@ -245,7 +245,7 @@ export const servicesData = {
       "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&q=80&w=1600",
     metaTitle: "Community Manager à Tanger & au Maroc | Code Trend",
     metaDescription:
-      "Développez une communauté active et engagée avec Code Trend à Tanger. Stratégie éditoriale, community management pro, modération et création de contenu social media.",
+      "Développez une communauté engagée avec Code Trend à Tanger : stratégie éditoriale, community management, modération et création de contenu social media.",
     stats: [
       { val: "+2.4M", label: "Impressions Générées / Mois" },
       { val: "+8.5%", label: "Taux d'Engagement Moyen" },
@@ -440,7 +440,7 @@ export const servicesData = {
       "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=1600",
     metaTitle: "Création de Contenu à Tanger : Reels, TikTok & Motion | Code Trend",
     metaDescription:
-      "Production de contenus digitaux percutants à Tanger et au Maroc : formats courts TikTok/Reels, motion design, infographies et visuels engageants pour vos réseaux.",
+      "Contenus digitaux percutants à Tanger et au Maroc : formats courts TikTok et Reels, motion design, infographies et visuels engageants pour vos réseaux.",
     stats: [
       { val: "+1 500", label: "Contenus Produits / An" },
       { val: "< 3 sec", label: "Temps d'Accroche Visuelle" },
@@ -505,7 +505,7 @@ export const servicesData = {
       "https://images.unsplash.com/photo-1562577309-4932fdd64cd1?auto=format&fit=crop&q=80&w=1600",
     metaTitle: "Agence SEO Tanger & Maroc : Référencement Google | Code Trend",
     metaDescription:
-      "Positionnez votre site sur la 1ère page de Google avec l'agence SEO Code Trend à Tanger. Audit technique, SEO local Tanger, mots-clés commerciaux et netlinking Maroc.",
+      "Gagnez en visibilité sur Google avec l'agence SEO Code Trend à Tanger : audit technique, SEO local, mots-clés commerciaux et netlinking pour le Maroc.",
     stats: [
       { val: "#1", label: "Objectif Top Position Google" },
       { val: "+300%", label: "Trafic Organique Qualifié" },
@@ -570,7 +570,7 @@ export const servicesData = {
       "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=1600",
     metaTitle: "Conseil Marketing & Stratégie de Croissance à Tanger | Code Trend",
     metaDescription:
-      "Accompagnement stratégique et consulting marketing à Tanger et au Maroc. Élaboration de feuilles de route business, scaling d'entreprise et optimisation de rentabilité.",
+      "Consulting marketing et stratégie de croissance à Tanger et au Maroc : feuille de route business, scaling d'entreprise et optimisation de la rentabilité.",
     stats: [
       { val: "+60", label: "Dirigeants Accompagnés" },
       { val: "x2.5", label: "Croissance Moyenne Annuelle" },
