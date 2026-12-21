@@ -105,8 +105,10 @@ const wrap = (inner) =>
   `<div id="root"><div style="max-width:900px;margin:0 auto;padding:96px 20px 40px;font-family:Inter,sans-serif;line-height:1.6">${inner}</div></div>`;
 
 function serviceBody(s, faqs) {
+  // Same rule as ServicePage.jsx: the highlight is added only when the title does not already contain it.
+  const h1 = s.heroTitle.includes(s.heroHighlight) ? s.heroTitle : `${s.heroTitle} ${s.heroHighlight}`;
   return wrap(`<nav><a href="/">Accueil</a> / <span>${esc(s.title)}</span></nav>
-<main><h1>${esc(s.heroTitle)} ${esc(s.heroHighlight)}</h1><p>${esc(s.heroSubtitle)}</p>
+<main><h1>${esc(h1)}</h1><p>${esc(s.heroSubtitle)}</p>
 <section><h2>${esc(s.pillarsTitle)}</h2><p>${esc(s.pillarsSubtitle)}</p>${s.pillars
     .map((p) => `<h3>${esc(p.title)}</h3><p>${esc(p.description)}</p>`).join("")}</section>
 <section><h2>Notre méthode</h2><ol>${s.steps

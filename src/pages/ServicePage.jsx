@@ -178,6 +178,7 @@ const ServicePage = ({ serviceSlug }) => {
             >
               <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.12] mb-5 text-white">
                 {service.heroTitle.split(service.heroHighlight)[0]}
+                {service.heroTitle.includes(service.heroHighlight) ? "" : " "}
                 <span className="gradient-text drop-shadow-[0_4px_24px_rgba(59,130,246,0.45)]">
                   {service.heroHighlight}
                 </span>

@@ -107,7 +107,7 @@ export const servicesData = {
     icon: Code2,
     title: "Création de Sites Web & E-Commerce",
     heroHighlight: "Sites Web & E-Commerce",
-    heroTitle: "Votre site web n'est pas une simple vitrine, c'est votre meilleur commercial.",
+    heroTitle: "Création de Sites Web & E-Commerce à Tanger : votre meilleur commercial.",
     heroSubtitle:
       "Design épuré, parcours utilisateur sans friction et optimisation SEO d'élite : nous concevons des plateformes web qui séduisent vos visiteurs et multiplient vos prises de contact.",
     heroBadge: "Développement Web & E-Commerce · Tanger & Maroc",
@@ -497,7 +497,7 @@ export const servicesData = {
     icon: Search,
     title: "SEO & Référencement Naturel au Maroc",
     heroHighlight: "SEO & Visibilité Google",
-    heroTitle: "Faites de Google votre première source de prospects qualifiés.",
+    heroTitle: "Agence SEO à Tanger : faites de Google votre première source de prospects qualifiés.",
     heroSubtitle:
       "Audit technique, optimisation sémantique, SEO Local à Tanger et stratégie de netlinking au Maroc pour positionner durablement votre site en tête des résultats de recherche Google et des moteurs IA.",
     heroBadge: "Référencement Naturel & SEO Local · Tanger & Maroc",
