@@ -3,7 +3,7 @@
 export const socialLinks = {
   facebook: "https://www.facebook.com/codetrendagency/",
   instagram: "https://www.instagram.com/codetrendagency/",
-  tiktok: "https://www.tiktok.com/@codetrendagency",
+  tiktok: "https://www.tiktok.com/@code.trend",
   linkedin: "https://www.linkedin.com/company/codetrendagency/",
   pinterest: "https://www.pinterest.com/CodeTrendagency/",
   youtube: "",
